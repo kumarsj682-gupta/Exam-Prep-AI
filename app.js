@@ -1,6 +1,4 @@
-// =========================================
-// SUBJECT DATABASE (Web Dev + Core Subjects)
-// =========================================
+
 const SUBJECT_DATA = {
     "Web Development": [
         {
